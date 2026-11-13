@@ -1,0 +1,8 @@
+{
+  "name": "excel_live_edit",
+  "description": "Excel me KHULI hui workbook me live badlav, screen pe turant dikhta hai aur file band nahi karni padti: naya column jodna (values ya formula), column aage-peeche karna, column hatana ya rename, kisi naam wali row ka cell khali ya set karna, row jodna, sort. stdin JSON: {\"file\":\"khuli file ka naam ya poora path (optional)\",\"ops\":[{\"op\":\"add_column\",\"header\":\"Rating\",\"values\":[4.5,3.9],\"before\":\"Status\"},{\"op\":\"move_column\",\"column\":\"Rating\",\"before\":\"Status\"},{\"op\":\"clear_where\",\"match_column\":\"Customer\",\"equals\":\"Diya Patel\",\"target_column\":\"Rating\"}]}. Baaki ops: delete_column, rename_column, set_where, set_cells, add_row, sort, info. Khali stdin = khuli sheet ke columns batata hai. Microsoft Excel chahiye; koi pip package nahi",
+  "version": "1.0.0",
+  "author": "Maya Team",
+  "type": "python",
+  "requirements": []
+}
